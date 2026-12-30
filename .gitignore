@@ -1,0 +1,12 @@
+# Never commit binary .afext archives into git history; publish via GitHub Releases
+*.afext
+dist/
+release-extensions/
+node_modules/
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

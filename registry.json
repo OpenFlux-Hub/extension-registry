@@ -1,6 +1,6 @@
 {
   "registryVersion": 1,
-  "updatedAt": "2026-12-30T10:32:23.544Z",
+  "updatedAt": "2026-12-30T11:39:49.152Z",
   "extensions": [
     {
       "id": "sparklink-keyboard",
@@ -12,13 +12,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 12207,
-      "sizeLabel": "12 KB",
-      "sha256": "ce5cd787e54e5ba72eafab838787cb1f2389f9950f74052efc5476ba3bc810c1",
-      "signature": null,
-      "verified": false,
+      "sizeBytes": 14623,
+      "sizeLabel": "14 KB",
+      "sha256": "57e9f6e6c5f34946ea350f80a5dcf6fcdff8ad5e37d22a54f0b0dd2eaa58fd2b",
+      "signature": "xCCWNnWjd529xRpz4NJu7DoQBPBoc5E+4FUzrzXEXedEgW/PdX7+uxhtcMV0Ju7audMXqId5EBeNhF9MFm04Bg==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/sparklink-keyboard-1.0.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/sparklink-keyboard-1.0.0.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/sparklink-keyboard-1.0.0.afext",
       "vidPidHints": [
         {
           "vendorId": 7334,
@@ -43,8 +43,7 @@
       ],
       "author": "OpenFlux Hub Core",
       "license": "MIT",
-      "updatedAt": "2026-12-30",
-      "description": "OpenFlux SDK v1 flagship device extension (1st package) for SparkLink PlayJoy magnetic-axis keyboards."
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "mchose-keyboard",
@@ -56,13 +55,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 200707,
-      "sizeLabel": "196 KB",
-      "sha256": "9dd5cda4060746c60148c61ca4ed71047084d128a9625c6541731cd5f22ea1d8",
-      "signature": null,
-      "verified": false,
+      "sizeBytes": 202744,
+      "sizeLabel": "198 KB",
+      "sha256": "f9d49552c3bf58b8be00385a5be9e66b4808fb9f632e529486e0bdf3388c1034",
+      "signature": "dpJFyC657M8r4oHcpf/krTQOr+zx6dV/35PkeoITUITCjIRs5TAZUCPN0xHlZS+42KiNFOKslIYs2dObRyDJAA==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-keyboard-1.0.1.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-keyboard-1.0.1.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/mchose-keyboard-1.0.1.afext",
       "vidPidHints": [
         {
           "vendorId": 14391,
@@ -82,8 +81,7 @@
       ],
       "author": "OpenFlux Hub Community",
       "license": "MIT",
-      "updatedAt": "2026-12-30",
-      "description": "OpenFlux SDK v1 flagship device extension for MCHOSE GT 75, God 60, Ace 60/68/75, Jet 75, Mix 87, and GLW/QHW keyboards."
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "mchose-mouse",
@@ -95,13 +93,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 79440,
-      "sizeLabel": "78 KB",
-      "sha256": "ed3373e2c4b8465de17440e2963774f9c0408dd0e9ebed5714dc149d737f3f09",
-      "signature": null,
-      "verified": false,
+      "sizeBytes": 81649,
+      "sizeLabel": "80 KB",
+      "sha256": "5f8650ffa0d6f96504a3ef7625bb3c7d8708fb97789f9aba9fcba64571296382",
+      "signature": "5TLAN34HT9i0EHNuGj+elgKFDlCq2Tq3vVl+nfkpfU2WLWV3UyVFszPQIM7/TjrM5dBnupnT/E6PPAa/temDBQ==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-mouse-1.0.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-mouse-1.0.0.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/mchose-mouse-1.0.0.afext",
       "vidPidHints": [
         {
           "vendorId": 14391,
@@ -151,8 +149,7 @@
       ],
       "author": "OpenFlux Hub Community",
       "license": "MIT",
-      "updatedAt": "2026-12-30",
-      "description": "OpenFlux SDK v1 flagship 8-component device extension for MCHOSE A5 V3 Ultra+ wireless mouse and MagDock companion."
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "via-keyboard",
@@ -164,13 +161,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 60814,
-      "sizeLabel": "59 KB",
-      "sha256": "f4b8be450af2a15cfc51b1dd91f17d3644d5d8470c2d2a7cb90d73e673b38a5b",
-      "signature": null,
-      "verified": false,
+      "sizeBytes": 63040,
+      "sizeLabel": "62 KB",
+      "sha256": "f75a743b5656c3bf3fa7f2b4fb2537fea0827c5970daca4fb2210acd93906ea4",
+      "signature": "kdCcRLu/0qNcCTkZvbc2chE9odz00KvhZcq9xkfWynyeDgxBM0EdjaV2O5E8gbfSE2VsXwcK4mCTMQ2YqQWTCQ==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/via-keyboard-0.4.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/via-keyboard-0.4.0.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/via-keyboard-0.4.0.afext",
       "vidPidHints": [
         {
           "vendorId": 12122,
@@ -190,8 +187,7 @@
       "author": "OpenFlux Hub Community",
       "license": "MIT",
       "updatedAt": "2026-12-30",
-      "supportMode": "full-driver",
-      "description": "OpenFlux SDK v1 device extension for QMK / VIA / Vial custom keyboards over WebHID Raw HID (0xFF60:0x0061)."
+      "supportMode": "full-driver"
     },
     {
       "id": "zmk-keyboard",
@@ -203,13 +199,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 36004,
-      "sizeLabel": "35 KB",
-      "sha256": "3b45141355b6208a6c2510e62ca73e904e266f24aa2145781a573d6fecbbe012",
-      "signature": null,
-      "verified": false,
+      "sizeBytes": 38305,
+      "sizeLabel": "37 KB",
+      "sha256": "0dae8cc982c44578f41d5f4d0f2d94b42d34043549ff854fe1694b4b5724555a",
+      "signature": "Ba5vzaF9sCbFpdu/OL2dQqwfJ7DV42PUMlVgKXruwTUpxBfMkFGEyoJUIdYOtrho7AEMhCk6XC6uf7FoTsc8Bg==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/zmk-keyboard-0.3.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/zmk-keyboard-0.3.0.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/zmk-keyboard-0.3.0.afext",
       "vidPidHints": [
         {
           "vendorId": 7504,
@@ -228,8 +224,7 @@
       "author": "OpenFlux Hub Community",
       "license": "MIT",
       "updatedAt": "2026-12-30",
-      "supportMode": "standalone-driver",
-      "description": "OpenFlux SDK v1 standalone device extension for ZMK Studio wireless/split keyboards over WebSerial and BLE GATT."
+      "supportMode": "standalone-driver"
     },
     {
       "id": "feat-auto-switch",
@@ -241,13 +236,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 3746,
+      "sizeBytes": 3681,
       "sizeLabel": "4 KB",
-      "sha256": "6267fef658f4f442257511e2264e8588ba01ba3001aad83f79589025b01efaec",
-      "signature": null,
-      "verified": false,
+      "sha256": "f7ca6a568b6adca5b558bc4c6c99ecefc8cc2657ef1c5e3b247e357b88fdca83",
+      "signature": "LA0tMFKLxjRhSdNJ7IKG9hHgI524LTHMUyhA/kZjmAOy5G87ixgkBiNHu4qnhqc7BvWDkUjYEFo5iHnlk9AQCA==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/feat-auto-switch-1.0.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/feat-auto-switch-1.0.0.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/feat-auto-switch-1.0.0.afext",
       "vidPidHints": [],
       "provides": [],
       "requires": [
@@ -260,8 +255,7 @@
       ],
       "author": "OpenFlux Hub Community",
       "license": "MIT",
-      "updatedAt": "2026-12-30",
-      "description": "OpenFlux SDK v1 cross-brand feature extension for automatic onboard profile switching via cap:profile.slot@1."
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "feat-gif-lighting",
@@ -273,13 +267,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 53091,
+      "sizeBytes": 53018,
       "sizeLabel": "52 KB",
-      "sha256": "a34f87bf91353bce75fadc92a139457da3d18b379ab7b075b5aa230955475cd1",
-      "signature": null,
-      "verified": false,
+      "sha256": "272b22a9fe921220de248d1c8e0f59f013e712dc57bb3dee327e06094c1d9da2",
+      "signature": "Q3xgyKQu4zsNT+/cQdjaXQGyTsqqLuyA6AOthfRfyvhK25qZJljLLgz//Bx8/hpuZRlP/VgOaz0I/9ohVlzLAg==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/feat-gif-lighting-1.0.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/feat-gif-lighting-1.0.0.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/feat-gif-lighting-1.0.0.afext",
       "vidPidHints": [],
       "provides": [],
       "requires": [
@@ -292,8 +286,7 @@
       ],
       "author": "OpenFlux Hub Community",
       "license": "MIT",
-      "updatedAt": "2026-12-30",
-      "description": "OpenFlux SDK v1 cross-brand feature extension for real-time GIF/image RGB frame streaming via cap:rgb.live-frame@1."
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "feat-rgb-sync",
@@ -305,13 +298,13 @@
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 2036,
+      "sizeBytes": 1967,
       "sizeLabel": "2 KB",
-      "sha256": "ccefd683e2cca2abe933f72521b3f39ea59bf39dd1db1a2ed3044580229e72cf",
-      "signature": null,
-      "verified": false,
+      "sha256": "40b169b7081bb29de0de0a38018fcbb5b93ff4f590266950881308844adf7f46",
+      "signature": "uCuFXJZrdkGVZMqweHUXJ1BlrlMJ1saIWCUK3bOEDWCAiA1yaOwGktYqRpECFlfVudVUpeQGOEx6fixqPNNsBg==",
+      "verified": true,
       "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/feat-rgb-sync-1.0.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/feat-rgb-sync-1.0.0.afext",
+      "mirrorUrl": "https://cnb.cool/OpenFlux-Hub/extension-registry/-/releases/latest/download/feat-rgb-sync-1.0.0.afext",
       "vidPidHints": [],
       "provides": [],
       "requires": [
@@ -324,8 +317,7 @@
       ],
       "author": "OpenFlux Hub Community",
       "license": "MIT",
-      "updatedAt": "2026-12-30",
-      "description": "OpenFlux SDK v1 cross-brand feature extension for 2D multi-layer RGB and audio sync via cap:rgb.live-frame@1."
+      "updatedAt": "2026-12-30"
     }
   ]
 }

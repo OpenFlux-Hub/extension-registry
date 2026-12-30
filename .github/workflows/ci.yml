@@ -1,0 +1,57 @@
+name: Validate & Publish OpenFlux Extension Registry
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'ext-v*'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-registry-index:
+    name: Validate registry.json Schema & Hashes
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify registry.json integrity
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const data = JSON.parse(fs.readFileSync("registry.json", "utf8"));
+            if (data.registryVersion !== 1) throw new Error("registryVersion must be 1");
+            if (!Array.isArray(data.extensions) || data.extensions.length < 6) {
+              throw new Error("Expected at least 6 extensions in registry.json");
+            }
+            const seen = new Set();
+            for (const ext of data.extensions) {
+              if (!ext.id || seen.has(ext.id)) throw new Error("Duplicate or empty extension id: " + ext.id);
+              seen.add(ext.id);
+              if (!/^[a-f0-9]{64}$/.test(ext.sha256 || "")) {
+                throw new Error("Invalid sha256 for " + ext.id);
+              }
+              if (typeof ext.sizeBytes !== "number" || ext.sizeBytes <= 0) {
+                throw new Error("Invalid sizeBytes for " + ext.id);
+              }
+              if (!String(ext.downloadUrl || "").includes("OpenFlux-Hub/extension-registry")) {
+                throw new Error("Unexpected downloadUrl for " + ext.id);
+              }
+            }
+            if (data.extensions[0].id !== "sparklink-keyboard") {
+              throw new Error("First registry package must be sparklink-keyboard");
+            }
+            console.log("Validated registry.json with", data.extensions.length, "extensions.");
+          '

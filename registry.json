@@ -1,6 +1,6 @@
 {
   "registryVersion": 1,
-  "updatedAt": "2026-12-30T07:57:25.743Z",
+  "updatedAt": "2026-12-30T10:32:23.544Z",
   "extensions": [
     {
       "id": "sparklink-keyboard",
@@ -52,17 +52,17 @@
       "name": "MCHOSE 迈从键盘驱动",
       "vendor": "mchose",
       "category": "keyboard",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "sdkApiVersion": 1,
       "minHubVersion": "1.3.0",
       "entry": "./entry.mjs",
-      "sizeBytes": 199558,
-      "sizeLabel": "195 KB",
-      "sha256": "b2c4072f709f0c690859c83e9844f879f05f5be213b3b799867bdf29a6f0c9f7",
+      "sizeBytes": 200707,
+      "sizeLabel": "196 KB",
+      "sha256": "9dd5cda4060746c60148c61ca4ed71047084d128a9625c6541731cd5f22ea1d8",
       "signature": null,
       "verified": false,
-      "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-keyboard-1.0.0.afext",
-      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-keyboard-1.0.0.afext",
+      "downloadUrl": "https://github.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-keyboard-1.0.1.afext",
+      "mirrorUrl": "https://gitee.com/OpenFlux-Hub/extension-registry/releases/latest/download/mchose-keyboard-1.0.1.afext",
       "vidPidHints": [
         {
           "vendorId": 14391,
